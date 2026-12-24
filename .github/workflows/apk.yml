@@ -1,4 +1,4 @@
-yaml
+
 name: Sestavit APK
 on: [push, workflow_dispatch]
 jobs:
